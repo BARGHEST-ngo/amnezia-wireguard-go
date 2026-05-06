@@ -3,8 +3,8 @@
 package device
 
 import (
-	"github.com/tailscale/wireguard-go/conn"
-	"github.com/tailscale/wireguard-go/rwcancel"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/conn"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/rwcancel"
 )
 
 func (device *Device) startRouteListener(_ conn.Bind) (*rwcancel.RWCancel, error) {

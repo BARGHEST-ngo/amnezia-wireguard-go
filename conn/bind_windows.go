@@ -17,7 +17,7 @@ import (
 
 	"golang.org/x/sys/windows"
 
-	"github.com/tailscale/wireguard-go/conn/winrio"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/conn/winrio"
 )
 
 const (

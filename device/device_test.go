@@ -23,10 +23,10 @@ import (
 
 	"go.uber.org/atomic"
 
-	"github.com/tailscale/wireguard-go/conn"
-	"github.com/tailscale/wireguard-go/conn/bindtest"
-	"github.com/tailscale/wireguard-go/tun"
-	"github.com/tailscale/wireguard-go/tun/tuntest"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/conn"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/conn/bindtest"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/tun"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/tun/tuntest"
 )
 
 // uapiCfg returns a string that contains cfg formatted use with IpcSet.

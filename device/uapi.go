@@ -18,8 +18,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/tailscale/wireguard-go/device/awg"
-	"github.com/tailscale/wireguard-go/ipc"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/device/awg"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/ipc"
 )
 
 type IPCError struct {
