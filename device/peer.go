@@ -12,8 +12,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/tailscale/wireguard-go/conn"
-	"github.com/tailscale/wireguard-go/device/awg"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/conn"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/device/awg"
 )
 
 type Peer struct {

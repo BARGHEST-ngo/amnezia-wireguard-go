@@ -3,7 +3,7 @@ package awg
 import (
 	"testing"
 
-	"github.com/tailscale/wireguard-go/device/awg/internal"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/device/awg/internal"
 	"github.com/stretchr/testify/require"
 )
 

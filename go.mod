@@ -1,4 +1,4 @@
-module github.com/tailscale/wireguard-go
+module github.com/BARGHEST-ngo/amnezia-wireguard-go
 
 go 1.24.4
 

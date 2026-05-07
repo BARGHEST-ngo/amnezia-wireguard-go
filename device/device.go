@@ -14,12 +14,12 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/tailscale/wireguard-go/conn"
-	"github.com/tailscale/wireguard-go/device/awg"
-	"github.com/tailscale/wireguard-go/ipc"
-	"github.com/tailscale/wireguard-go/ratelimiter"
-	"github.com/tailscale/wireguard-go/rwcancel"
-	"github.com/tailscale/wireguard-go/tun"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/conn"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/device/awg"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/ipc"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/ratelimiter"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/rwcancel"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/tun"
 )
 
 type Version uint8

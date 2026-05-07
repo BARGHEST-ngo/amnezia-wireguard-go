@@ -8,7 +8,7 @@ package device
 import (
 	"fmt"
 
-	"github.com/tailscale/wireguard-go/tun"
+	"github.com/BARGHEST-ngo/amnezia-wireguard-go/tun"
 )
 
 const DefaultMTU = 1420
